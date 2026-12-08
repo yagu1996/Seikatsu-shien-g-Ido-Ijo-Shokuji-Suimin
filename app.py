@@ -653,10 +653,10 @@ RAW_HTML_TEMPLATE = r"""<!DOCTYPE html>
   <!-- タブメニュー -->
   <nav class="tab-bar">
     <button type="button" class="tab-btn active" data-tab="tab-info" onclick="switchTab('tab-info')">{基本|きほん}<br>{情報|じょうほう}</button>
-    <button type="button" class="tab-btn" data-tab="tab-p1" onclick="switchTab('tab-p1')">1{限|げん}①</button>
-    <button type="button" class="tab-btn" data-tab="tab-p2" onclick="switchTab('tab-p2')">1{限|げん}②</button>
-    <button type="button" class="tab-btn" data-tab="tab-p3" onclick="switchTab('tab-p3')">2{限|げん}①</button>
-    <button type="button" class="tab-btn" data-tab="tab-p4" onclick="switchTab('tab-p4')">2{限|げん}②</button>
+    <button type="button" class="tab-btn" data-tab="tab-p1" onclick="switchTab('tab-p1')">Part 1</button>
+    <button type="button" class="tab-btn" data-tab="tab-p2" onclick="switchTab('tab-p2')">Part 2</button>
+    <button type="button" class="tab-btn" data-tab="tab-p3" onclick="switchTab('tab-p3')">Part 3</button>
+    <button type="button" class="tab-btn" data-tab="tab-p4" onclick="switchTab('tab-p4')">Part 4</button>
     <button type="button" class="tab-btn" data-tab="tab-submit" onclick="switchTab('tab-submit')">{提出|ていしゅつ}</button>
   </nav>
 
@@ -703,11 +703,11 @@ RAW_HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
       </div>
 
-      <button type="button" class="primary-btn" onclick="switchTab('tab-p1')">1{限|げん}①の{問題|もんだい}へ{進|すす}む →</button>
+      <button type="button" class="primary-btn" onclick="switchTab('tab-p1')">Part 1 の{問題|もんだい}へ{進|すす}む →</button>
     </div>
 
     <div class="card">
-      <h3 class="card-title">{学習|がくしゅう}の{進|すす}め{方|かた}（90{分|ぷん}×2{限|げん}＝180{分|ぷん}）</h3>
+      <h3 class="card-title">{学習|がくしゅう}の{進|すす}め{方|かた}</h3>
       <p class="sub-note">
         1. {問題文|もんだいぶん}の【 】をタップすると、{下|した}から{言葉|ことば}リストが{出|で}ます。<br>
         2. {正|ただ}しい{言葉|ことば}をタップして、40{問|もん}すべての{空欄|くうらん}をうめましょう。<br>
@@ -717,10 +717,10 @@ RAW_HTML_TEMPLATE = r"""<!DOCTYPE html>
     </div>
   </section>
 
-  <!-- タブ2：1限①（【1】〜【10】） -->
+  <!-- タブ2：Part 1（【1】〜【10】） -->
   <section id="tab-p1" class="tab-panel">
     <div class="card">
-      <h2 class="card-title">1{限|げん}①：ボディメカニクスと{片麻痺|かたまひ}の{基礎|きそ}（【1】〜【10】）</h2>
+      <h2 class="card-title">Part 1：ボディメカニクスと{片麻痺|かたまひ}の{基礎|きそ}（【1】〜【10】）</h2>
       <div class="part-toolbar">
         <button type="button" class="sub-action-btn" onclick="toggleHint('hint1')">● ヒントを{見|み}る</button>
         <button type="button" class="sub-action-btn check-btn" onclick="gradePart(1)">✓ {答|こた}え{合|あ}わせ</button>
@@ -745,14 +745,14 @@ RAW_HTML_TEMPLATE = r"""<!DOCTYPE html>
         ベッドの{端|はし}から{立|た}ち{上|あ}がるときは、{両方|りょうほう}の<span class="blank-slot" data-q="8"></span>がしっかり{床|ゆか}についているか{確認|かくにん}し、{頭|あたま}を{膝|ひざ}より{前|まえ}に{出|だ}す<span class="blank-slot" data-q="9"></span>の{動|うご}きで{自然|しぜん}に{立|た}ち{上|あ}がります。{介助|かいじょ}の{前|まえ}には{必|かなら}ず{説明|せつめい}し、{本人|ほんにん}の<span class="blank-slot" data-q="10"></span>を{得|え}ます。
       </p>
 
-      <button type="button" class="primary-btn" onclick="switchTab('tab-p2')">1{限|げん}②の{問題|もんだい}へ{進|すす}む →</button>
+      <button type="button" class="primary-btn" onclick="switchTab('tab-p2')">Part 2 の{問題|もんだい}へ{進|すす}む →</button>
     </div>
   </section>
 
-  <!-- タブ3：1限②（【11】〜【22】） -->
+  <!-- タブ3：Part 2（【11】〜【22】） -->
   <section id="tab-p2" class="tab-panel">
     <div class="card">
-      <h2 class="card-title">1{限|げん}②：{移乗|いじょう}の{福祉|ふくし}{用具|ようぐ}と{車|くるま}いすの{姿勢|しせい}（【11】〜【22】）</h2>
+      <h2 class="card-title">Part 2：{移乗|いじょう}の{福祉|ふくし}{用具|ようぐ}と{車|くるま}いすの{姿勢|しせい}（【11】〜【22】）</h2>
       <div class="part-toolbar">
         <button type="button" class="sub-action-btn" onclick="toggleHint('hint2')">● ヒントを{見|み}る</button>
         <button type="button" class="sub-action-btn check-btn" onclick="gradePart(2)">✓ {答|こた}え{合|あ}わせ</button>
@@ -777,14 +777,14 @@ RAW_HTML_TEMPLATE = r"""<!DOCTYPE html>
         お{尻|しり}が{前|まえ}にずれた{浅|あさ}い{座|すわ}り{方|かた}を<span class="blank-slot" data-q="18"></span>といい、そのままにすると{皮膚|ひふ}が{傷|きず}つく<span class="blank-slot" data-q="19"></span>（{床|とこ}ずれ）ができやすくなります。{深|ふか}く{座|すわ}ったあとは{背中|せなか}のつっぱりをとる<span class="blank-slot" data-q="20"></span>を{行|おこな}い、{膝|ひざ}や{足首|あしくび}がほぼ<span class="blank-slot" data-q="21"></span>になるよう{整|ととの}え、{体圧|たいあつ}を{分散|ぶんさん}する<span class="blank-slot" data-q="22"></span>を{敷|し}きます。
       </p>
 
-      <button type="button" class="primary-btn" onclick="switchTab('tab-p3')">2{限|げん}①の{問題|もんだい}へ{進|すす}む →</button>
+      <button type="button" class="primary-btn" onclick="switchTab('tab-p3')">Part 3 の{問題|もんだい}へ{進|すす}む →</button>
     </div>
   </section>
 
-  <!-- タブ4：2限①（【23】〜【32】） -->
+  <!-- タブ4：Part 3（【23】〜【32】） -->
   <section id="tab-p3" class="tab-panel">
     <div class="card">
-      <h2 class="card-title">2{限|げん}①：{休息|きゅうそく}・{睡眠|すいみん}と{自律|じりつ}に{向|む}けた{食事|しょくじ}（【23】〜【32】）</h2>
+      <h2 class="card-title">Part 3：{休息|きゅうそく}・{睡眠|すいみん}と{自律|じりつ}に{向|む}けた{食事|しょくじ}（【23】〜【32】）</h2>
       <div class="part-toolbar">
         <button type="button" class="sub-action-btn" onclick="toggleHint('hint3')">● ヒントを{見|み}る</button>
         <button type="button" class="sub-action-btn check-btn" onclick="gradePart(3)">✓ {答|こた}え{合|あ}わせ</button>
@@ -808,14 +808,14 @@ RAW_HTML_TEMPLATE = r"""<!DOCTYPE html>
         {介護者|かいごしゃ}は{立|た}ったまま{上|うえ}から{介助|かいじょ}せず、{椅子|いす}に{座|すわ}って{利用者|りようしゃ}と{同|おな}じ<span class="blank-slot" data-q="30"></span>の{高|たか}さに{合|あ}わせます。{握|にぎ}りやすいスプーンなどの<span class="blank-slot" data-q="31"></span>を{活用|かつよう}し、「{自分|じぶん}で{食|た}べたい」という<span class="blank-slot" data-q="32"></span>を{支|ささ}えます。
       </p>
 
-      <button type="button" class="primary-btn" onclick="switchTab('tab-p4')">2{限|げん}②の{問題|もんだい}へ{進|すす}む →</button>
+      <button type="button" class="primary-btn" onclick="switchTab('tab-p4')">Part 4 の{問題|もんだい}へ{進|すす}む →</button>
     </div>
   </section>
 
-  <!-- タブ5：2限②（【33】〜【40】＋声かけ） -->
+  <!-- タブ5：Part 4（【33】〜【40】＋声かけ） -->
   <section id="tab-p4" class="tab-panel">
     <div class="card">
-      <h2 class="card-title">2{限|げん}②：{総合|そうごう}{事例|じれい}・{佐藤|さとう}さんの1{日|にち}を{支|ささ}える（【33】〜【40】）</h2>
+      <h2 class="card-title">Part 4：{総合|そうごう}{事例|じれい}・{佐藤|さとう}さんの1{日|にち}を{支|ささ}える（【33】〜【40】）</h2>
       <div class="case-box">
         <strong>■ {事例|じれい}：{佐藤|さとう}さん（80{歳|さい}・{左|ひだり}{片麻痺|かたまひ}）</strong><br>
         {夜|よる}は{背中|せなか}が{痛|いた}くて{眠|ねむ}れず、{昼間|ひるま}もうとうとしています。{車|くるま}いすへ{移|うつ}るとき、{職員|しょくいん}に{抱|かか}えられるのが{申|もう}し{訳|わけ}なくて「ベッドのままでいい」と{遠慮|えんりょ}します。{食事|しょくじ}も{姿勢|しせい}がくずれ、{職員|しょくいん}に{全部|ぜんぶ}{食|た}べさせてもらうことが{増|ふ}えました。
@@ -941,7 +941,7 @@ RAW_HTML_TEMPLATE = r"""<!DOCTYPE html>
 </div>
 
 <script>
-const STORAGE_KEY = "care_transfer_fill_v3";
+const STORAGE_KEY = "care_transfer_fill_v4";
 
 // 全40問の正解データ（HTMLルビ付きラベルとプレーンテキスト）
 const QUESTIONS = {
@@ -1012,6 +1012,10 @@ let state = {
 
 let activeQuestionNum = null;
 
+function getPartLabel(partNum) {
+  return `Part ${partNum}`;
+}
+
 function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -1037,7 +1041,6 @@ function saveState() {
 function initUI() {
   loadState();
 
-  // 入力欄の復元
   document.getElementById("inputSid").value = state.sid;
   document.getElementById("inputName").value = state.name;
   document.getElementById("freeVoice").value = state.freeVoice;
@@ -1147,7 +1150,7 @@ function openWordSheet(qNum) {
   const optionIds = PART_CHOICES[part];
   const currentChosen = parseInt(state.answers[qNum] || 0, 10);
 
-  document.getElementById("sheetTitle").innerHTML = `【${qNum}】に{入|はい}る{言葉|ことば}をえらんでください`;
+  document.getElementById("sheetTitle").innerHTML = `【${qNum}】（${getPartLabel(part)}）に{入|はい}る{言葉|ことば}`;
   const grid = document.getElementById("wordGrid");
   grid.innerHTML = optionIds.map(id => {
     const activeCls = (id === currentChosen) ? "word-option-btn active-word" : "word-option-btn";
@@ -1168,7 +1171,6 @@ function chooseWord(choiceId) {
   if (!activeQuestionNum) return;
   const part = QUESTIONS[activeQuestionNum].part;
   state.answers[activeQuestionNum] = choiceId;
-  // 再選択時はそのパートの採点表示を更新
   saveState();
   renderAllBlanks();
   if (state.gradedParts[part]) {
@@ -1200,7 +1202,7 @@ function gradePart(part, silent) {
   });
   renderAllBlanks();
   const box = document.getElementById("score" + part);
-  box.innerHTML = `{採点|さいてん}{結果|けっか}：${ids.length} {問中|もんちゅう} <strong>${correct} {問|もん}{正解|せいかい}</strong>！（{赤|あか}い{枠|わく}をタップすると{直|なお}せます）`;
+  box.innerHTML = `${getPartLabel(part)} {採点|さいてん}{結果|けっか}：${ids.length} {問中|もんちゅう} <strong>${correct} {問|もん}{正解|せいかい}</strong>！（{赤|あか}い{枠|わく}をタップすると{直|なお}せます）`;
   box.classList.add("open");
   updateSummaryAndProgress();
 }
@@ -1337,7 +1339,7 @@ function buildPlainTextReport() {
   const stats = getScoreStats();
   const lines = [];
   lines.push("========================================");
-  lines.push("生活支援技術（90分×2限）移乗・睡眠・食事 穴埋めワーク");
+  lines.push("生活支援技術 移乗・睡眠・食事 穴埋めワーク");
   lines.push("========================================");
   lines.push(`提出日時：${getTimestampStr()}`);
   lines.push(`クラス名：${state.cls}`);
@@ -1347,11 +1349,16 @@ function buildPlainTextReport() {
   lines.push(`回答数：${stats.answered} / 40問`);
   lines.push(`正解数：${stats.correct} / 40問`);
   lines.push("----------------------------------------");
+  let currentPart = 0;
   for (let i = 1; i <= 40; i++) {
+    if (QUESTIONS[i].part !== currentPart) {
+      currentPart = QUESTIONS[i].part;
+      lines.push(`[${getPartLabel(currentPart)}]`);
+    }
     const cid = parseInt(state.answers[i] || 0, 10);
     const ansText = (cid && QUESTIONS[cid]) ? QUESTIONS[cid].plain : "（未回答）";
     const judge = (cid === i) ? "○" : "×";
-    lines.push(`【${String(i).padStart(2, "0")}】 ${ judge } 回答：${ansText} （正解：${QUESTIONS[i].plain}）`);
+    lines.push(`【${String(i).padStart(2, "0")}】 ${judge} 回答：${ansText} （正解：${QUESTIONS[i].plain}）`);
   }
   lines.push("----------------------------------------");
   lines.push("【佐藤さんへのやさしい声かけ・まとめ】");
@@ -1378,15 +1385,16 @@ function buildCsvReport() {
     const cid = parseInt(state.answers[i] || 0, 10);
     const ansText = (cid && QUESTIONS[cid]) ? QUESTIONS[cid].plain : "";
     const judge = (cid === i) ? 1 : 0;
+    const partLabel = getPartLabel(QUESTIONS[i].part);
     rows.push([
       ts, state.cls, state.sid, state.name, state.grp,
-      i, `${QUESTIONS[i].part}`, ansText, QUESTIONS[i].plain, judge, stats.correct
+      i, partLabel, ansText, QUESTIONS[i].plain, judge, stats.correct
     ].map(csvEscape).join(","));
   }
 
   rows.push([
     ts, state.cls, state.sid, state.name, state.grp,
-    "声かけ_まとめ", "4", (state.freeVoice || "").trim(), "", "", stats.correct
+    "声かけ_まとめ", "Part 4", (state.freeVoice || "").trim(), "", "", stats.correct
   ].map(csvEscape).join(","));
 
   // Excel文字化け防止のためUTF-8 BOMを先頭に付与
@@ -1425,7 +1433,6 @@ async function exportFile(preferShare) {
       }
     } catch (err) {
       if (err && err.name === "AbortError") return;
-      // iframe制限等で失敗した場合はそのまま自動ダウンロードへフォールバック
     }
   }
 
