@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="color-scheme" content="light only">
   <title>せいかつしえんぎじゅつ 180ぷん あなうめワークブック</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -89,6 +90,22 @@
     }
     textarea, input[type="text"] {
       line-height: 1.8;
+    }
+    :root {
+      color-scheme: light only !important;
+    }
+
+    html, body {
+      background-color: #f8fafc !important;
+      color: #0f172a !important;
+      forced-color-adjust: none;
+    }
+
+    /* 入力欄・選択肢ボタン・下から出る語群シートの背景と文字色を明示固定 */
+    input, textarea, select, button {
+      color-scheme: light only !important;
+      background-color: #ffffff;
+      color: #0f172a;
     }
   </style>
 </head>
